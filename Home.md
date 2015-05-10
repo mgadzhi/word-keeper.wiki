@@ -1,1 +1,1 @@
-Home
+# [Helpful links](https://github.com/mgadzhi/word-keeper/wiki/Helpful-links)
